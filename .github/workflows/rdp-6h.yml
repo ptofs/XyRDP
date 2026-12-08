@@ -24,7 +24,7 @@ on:
     inputs:
       durasi_menit:
         description: "Durasi sesi (menit). 6 jam pas = 360"
-        required: true
+        required: false
         default: "360"
         type: choice
         options:

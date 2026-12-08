@@ -1,19 +1,19 @@
 {
-  "active": false,
-  "hostname": "xyrdp-4",
+  "active": true,
+  "hostname": "xyrdp-5",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Windows 10 look",
   "rdp_port": 3389,
-  "rdp_user": "kontol",
+  "rdp_user": "xyadmin",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-08T09:26:35Z",
-  "expires_at": "2026-12-08T15:21:35Z",
+  "started_at": "2026-12-08T09:38:00Z",
+  "expires_at": "2026-12-08T15:33:00Z",
   "duration_menit": 355,
-  "run_id": "48029366922",
-  "run_number": "4",
-  "run_url": "https://github.com/ptofs/XyRDP/actions/runs/48029366922",
+  "run_id": "48031362158",
+  "run_number": "5",
+  "run_url": "https://github.com/ptofs/XyRDP/actions/runs/48031362158",
   "mode": "bersih+win10",
   "win10": {
     "look": "ok",
@@ -40,17 +40,17 @@
     "note": "Host siap dipakai klien XyDesk Remote mode Koneksi RDP (Host+Port tunnel). Kunci WinStations\\RDP-Tcp sengaja TIDAK ditulis supaya listener 3389 tidak mati di runner GitHub."
   },
   "grafis": {
-    "files": "opengl32.dll,libgallium_wgl.dll,vulkan_lvp.dll",
-    "debug": "loader-tidak-ada",
-    "install": "mesa 26.3.1.0 [Mesa/X.org]",
-    "vulkan": "lavapipe (CPU) / loader vulkan-1.dll tidak ada",
+    "opengl": "4.6 (Core Profile) Mesa 26.3.1 (git-f367ac0da2) | llvmpipe (LLVM 23.1.6, 256 bits) | Mesa",
     "loader": "",
-    "mode": "software",
-    "dir": "C:\\XyRDP\\grafis",
+    "files": "opengl32.dll,libgallium_wgl.dll,vulkan_lvp.dll",
     "mesa": "26.3.1",
-    "note": "GPU software (CPU): OpenGL 4.6 (llvmpipe) + Vulkan lavapipe + WARP bawaan. Runner GitHub tanpa GPU fisik; 3D berat tetap lambat.",
     "adapters": "Microsoft Hyper-V Video",
-    "opengl": "4.6 (Core Profile) Mesa 26.3.1 (git-f367ac0da2) | llvmpipe (LLVM 23.1.6, 256 bits) | Mesa"
+    "note": "GPU software (CPU): OpenGL 4.6 (llvmpipe) + Vulkan lavapipe + WARP bawaan. Runner GitHub tanpa GPU fisik; 3D berat tetap lambat.",
+    "debug": "loader-tidak-ada",
+    "mode": "software",
+    "vulkan": "lavapipe (CPU) / loader vulkan-1.dll tidak ada",
+    "install": "mesa 26.3.1.0 [Mesa/X.org]",
+    "dir": "C:\\XyRDP\\grafis"
   },
   "extras": {
     "lightshot": "skip",
@@ -59,43 +59,42 @@
     "wallpaper_file": "wallpaper.jpg",
     "vscode": "skip",
     "notepadpp": "skip",
-    "admin": false
+    "admin": true
   },
   "akses": {
     "mode": "tailscale",
     "rustdesk": {
       "status": "skip",
       "service": null,
+      "id": "",
       "server": "rs-ny.rustdesk.com / rs-sg.rustdesk.com (server publik RustDesk)",
-      "client": "Unduh app RustDesk (gratis) -> masukkan ID + password",
-      "id": ""
+      "client": "Unduh app RustDesk (gratis) -> masukkan ID + password"
     },
     "tailscale": {
       "status": "ok",
-      "ip": "100.122.24.9",
-      "magicdns": "xyrdp-4.tail028e58.ts.net.",
-      "hostname": "xyrdp-4",
+      "ip": "100.79.22.7",
+      "magicdns": "xyrdp-5.tail028e58.ts.net.",
+      "hostname": "xyrdp-5",
       "funnel": "tidak aktif",
       "funnel_addr": "",
-      "note": "Di HP: pasang app Tailscale + login akun yang sama, lalu Host=100.122.24.9 Port=3389 di XyDesk Remote (atau mstsc). Funnel: tidak aktif"
+      "note": "Di HP: pasang app Tailscale + login akun yang sama, lalu Host=100.79.22.7 Port=3389 di XyDesk Remote (atau mstsc). Funnel: tidak aktif"
     },
     "tunnel": {
       "status": "skip",
       "provider": "",
+      "host": "",
+      "port": 0,
+      "address": "",
       "rdp_local": "",
       "selftest": "",
       "outside": "",
       "note2": "",
-      "note": "Isi Host+Port ini di XyDesk Remote (Koneksi RDP) atau mstsc; user kontol",
-      "host": "",
-      "port": 0,
-      "address": ""
+      "note": "Isi Host+Port ini di XyDesk Remote (Koneksi RDP) atau mstsc; user xyadmin"
     }
   },
   "memory": {
     "total_mb": 16379,
-    "available_mb": 13721,
+    "available_mb": 13714,
     "measured": "akhir setup"
-  },
-  "stopped_at": "2026-12-08T09:35:17Z"
+  }
 }

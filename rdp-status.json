@@ -1,6 +1,6 @@
 {
-  "active": false,
-  "hostname": "xyrdp-5",
+  "active": true,
+  "hostname": "xyrdp-6",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Windows 10 look",
@@ -8,12 +8,12 @@
   "rdp_user": "xyadmin",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-08T09:38:00Z",
-  "expires_at": "2026-12-08T15:33:00Z",
+  "started_at": "2026-12-28T13:24:21Z",
+  "expires_at": "2026-12-28T19:19:21Z",
   "duration_menit": 355,
-  "run_id": "48031362158",
-  "run_number": "5",
-  "run_url": "https://github.com/ptofs/XyRDP/actions/runs/48031362158",
+  "run_id": "52304178874",
+  "run_number": "6",
+  "run_url": "https://github.com/ptofs/XyRDP/actions/runs/52304178874",
   "mode": "bersih+win10",
   "win10": {
     "look": "ok",
@@ -40,16 +40,16 @@
     "note": "Host siap dipakai klien XyDesk Remote mode Koneksi RDP (Host+Port tunnel). Kunci WinStations\\RDP-Tcp sengaja TIDAK ditulis supaya listener 3389 tidak mati di runner GitHub."
   },
   "grafis": {
-    "opengl": "4.6 (Core Profile) Mesa 26.3.1 (git-f367ac0da2) | llvmpipe (LLVM 23.1.6, 256 bits) | Mesa",
-    "loader": "",
-    "files": "opengl32.dll,libgallium_wgl.dll,vulkan_lvp.dll",
-    "mesa": "26.3.1",
-    "adapters": "Microsoft Hyper-V Video",
-    "note": "GPU software (CPU): OpenGL 4.6 (llvmpipe) + Vulkan lavapipe + WARP bawaan. Runner GitHub tanpa GPU fisik; 3D berat tetap lambat.",
-    "debug": "loader-tidak-ada",
     "mode": "software",
-    "vulkan": "lavapipe (CPU) / loader vulkan-1.dll tidak ada",
-    "install": "mesa 26.3.1.0 [Mesa/X.org]",
+    "debug": "",
+    "install": "mesa 26.3.3.0 [Mesa/X.org]",
+    "opengl": "4.6 (Core Profile) Mesa 26.3.3 (git-d49ebef131) | llvmpipe (LLVM 23.1.8, 256 bits) | Mesa",
+    "note": "GPU software (CPU): OpenGL 4.6 (llvmpipe) + Vulkan lavapipe + WARP bawaan. Runner GitHub tanpa GPU fisik; 3D berat tetap lambat.",
+    "loader": "vulkan-1.dll 1.4.370.0 (LunarG)",
+    "files": "opengl32.dll,libgallium_wgl.dll,vulkan_lvp.dll,vulkan-1.dll",
+    "mesa": "26.3.3",
+    "vulkan": "llvmpipe (LLVM 23.1.8, 256 bits) (PHYSICAL_DEVICE_TYPE_CPU)",
+    "adapters": "Microsoft Hyper-V Video",
     "dir": "C:\\XyRDP\\grafis"
   },
   "extras": {
@@ -66,37 +66,35 @@
     "rustdesk": {
       "status": "skip",
       "service": null,
+      "id": "",
       "server": "rs-ny.rustdesk.com / rs-sg.rustdesk.com (server publik RustDesk)",
-      "client": "Unduh app RustDesk (gratis) -> masukkan ID + password",
-      "id": ""
+      "client": "Unduh app RustDesk (gratis) -> masukkan ID + password"
     },
     "tailscale": {
       "status": "ok",
-      "ip": "100.79.22.7",
-      "magicdns": "xyrdp-5.tail028e58.ts.net.",
-      "hostname": "xyrdp-5",
+      "ip": "100.101.64.36",
+      "magicdns": "xyrdp-6.tail028e58.ts.net.",
+      "hostname": "xyrdp-6",
       "funnel": "tidak aktif",
       "funnel_addr": "",
-      "note": "Di HP: pasang app Tailscale + login akun yang sama, lalu Host=100.79.22.7 Port=3389 di XyDesk Remote (atau mstsc). Funnel: tidak aktif"
+      "note": "Di HP: pasang app Tailscale + login akun yang sama, lalu Host=100.101.64.36 Port=3389 di XyDesk Remote (atau mstsc). Funnel: tidak aktif"
     },
     "tunnel": {
       "status": "skip",
       "provider": "",
+      "host": "",
+      "port": 0,
+      "address": "",
       "rdp_local": "",
       "selftest": "",
       "outside": "",
       "note2": "",
-      "note": "Isi Host+Port ini di XyDesk Remote (Koneksi RDP) atau mstsc; user xyadmin",
-      "host": "",
-      "port": 0,
-      "address": ""
+      "note": "Isi Host+Port ini di XyDesk Remote (Koneksi RDP) atau mstsc; user xyadmin"
     }
   },
   "memory": {
     "total_mb": 16379,
-    "available_mb": 13714,
+    "available_mb": 13590,
     "measured": "akhir setup"
-  },
-  "heartbeat_at": "2026-12-08T15:10:47Z",
-  "stopped_at": "2026-12-08T15:30:55Z"
+  }
 }
